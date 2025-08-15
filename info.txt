@@ -1,0 +1,55 @@
+1)
+//To run nodejs application with thread pool size
+set UV_OOL_SIZE=1 && node server.js
+
+//// to run stress/load testing to chcek multiple concurrent request using Apache benchmark
+ab -n 500 -c 100 "http://localhostt:3000/" | findstr "Requests"
+Completed 100 requests
+Completed 200 requests
+Completed 300 requests
+Completed 400 requests
+Completed 500 requests
+Finished 500 requests
+Requests per second:    2.36 [#/sec] (mean)
+
+2)
+//To run nodejs application with thread pool size
+set UV_OOL_SIZE=2 && node server.js
+
+//// to run stress/load testing to chcek multiple concurrent request using Apache benchmark
+ab -n 500 -c 100 "http://localhostt:3000/" | findstr "Requests"
+Completed 100 requests
+Completed 200 requests
+Completed 300 requests
+Completed 400 requests
+Completed 500 requests
+Finished 500 requests
+Requests per second:    4.43 [#/sec] (mean)
+
+3)
+//To run nodejs application with thread pool size
+set UV_OOL_SIZE=3 && node server.js
+
+//// to run stress/load testing to chcek multiple concurrent request using Apache benchmark
+ab -n 500 -c 100 "http://localhostt:3000/" | findstr "Requests"
+Completed 100 requests
+Completed 200 requests
+Completed 300 requests
+Completed 400 requests
+Completed 500 requests
+Finished 500 requests
+Requests per second:    6.41 [#/sec] (mean)
+
+4)
+//To run nodejs application with thread pool size
+set UV_OOL_SIZE=4 && node server.js
+
+//// to run stress/load testing to chcek multiple concurrent request using Apache benchmark
+ab -n 500 -c 100 "http://localhostt:3000/" | findstr "Requests"
+Completed 100 requests
+Completed 200 requests
+Completed 300 requests
+Completed 400 requests
+Completed 500 requests
+Finished 500 requests
+Requests per second:    7.80 [#/sec] (mean)
